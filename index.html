@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#17151d" />
+  <meta name="description" content="Queen Emlak — Ataşehir merkezli, İstanbul'un seçkin bölgelerinde konut, lüks yaşam, ticari mülk ve yatırım gayrimenkulleri sunan kurumsal gayrimenkul şirketi." />
+  <title>Queen Emlak | İstanbul'da Premium Gayrimenkul Deneyimi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-progress" aria-hidden="true"><span id="pageProgress"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Queen Emlak ana sayfa">
+        <span class="brand-mark">QE</span>
+        <span class="brand-copy"><strong>QUEEN</strong><small>EMLAK</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a href="#ilanlar">Aktif İlanlar</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#bolgeler">Bölgeler</a>
+        <a href="#ekibimiz">Ekibimiz</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="text-link" data-open="search">İlan Ara</button>
+        <button type="button" class="btn btn-solid" data-open="valuation">Ücretsiz Değerleme</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <p>MENÜ</p>
+      <a href="#ilanlar">Aktif İlanlar</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#bolgeler">Bölgeler</a>
+      <a href="#ekibimiz">Ekibimiz</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#iletisim">İletişim</a>
+      <button class="btn btn-solid full" type="button" data-open="valuation">Ücretsiz Değerleme</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image:url('https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.pexels.com/photos/7031406/pexels-photo-7031406.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.pexels.com/photos/8134828/pexels-photo-8134828.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow light"><span></span>Ataşehir merkezli premium gayrimenkul deneyimi</div>
+          <h1>İstanbul’un hareketli yaşam hatlarında <em>prestijli, veri odaklı ve güven veren</em> gayrimenkul danışmanlığı.</h1>
+          <p>Queen Emlak; Ataşehir merkez ofisiyle Üsküdar, Kadıköy, Ataşehir, Bağcılar, Maltepe ve Sancaktepe bölgelerinde konut, lüks yaşam, ticari mülk ve yatırım portföylerini modern sunum diliyle yöneten kurumsal bir gayrimenkul markasıdır.</p>
+          <div class="hero-actions">
+            <button class="btn btn-light" type="button" data-open="search">Aktif İlanları Gör</button>
+            <a class="btn btn-outline-light" href="tel:+905056846107">0 (505) 684 61 07</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal delay-1">
+          <div class="panel-head">
+            <span>OFİS BİLGİSİ</span>
+            <strong>Queen Emlak</strong>
+          </div>
+          <div class="panel-row"><b>Merkez Ofis</b><small>Barbaros, 34746 Ataşehir / İstanbul</small></div>
+          <div class="panel-row"><b>Uzmanlık Hattı</b><small>Konut · Lüks Yaşam · Ticari Mülk · Yatırım</small></div>
+          <div class="panel-row"><b>Çalışma Bölgeleri</b><small>Üsküdar, Kadıköy, Ataşehir, Bağcılar, Maltepe, Sancaktepe</small></div>
+          <button class="panel-action" type="button" data-open="valuation">Mülkünüz için ön değer talep edin <span>↗</span></button>
+        </aside>
+      </div>
+
+      <div class="shell hero-metrics reveal delay-2">
+        <div class="metric-card"><strong>İSTANBUL</strong><small>çok bölgeli çalışma ağı</small></div>
+        <div class="metric-card"><strong>PREMIUM</strong><small>kurumsal sunum ve detaylı ilan akışı</small></div>
+        <div class="metric-card"><strong>YATIRIM</strong><small>konut ve ticari danışmanlık dengesi</small></div>
+        <div class="metric-card slider-nav-card">
+          <button type="button" class="slider-arrow" id="heroPrev" aria-label="Önceki görsel">‹</button>
+          <div class="slider-dots" id="heroDots"></div>
+          <button type="button" class="slider-arrow" id="heroNext" aria-label="Sonraki görsel">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="command-strip">
+      <div class="shell command-strip-inner reveal">
+        <div class="command-copy">
+          <span>HIZLI EYLEM ALANI</span>
+          <strong>Bu tasarım portföy sayfası değil, işlem odaklı gayrimenkul deneyimi sunar.</strong>
+          <p>Ziyaretçi aktif ilanlara anında ulaşır, detayları inceler, bölge dinamiklerini görür, ekip üyeleriyle iletişime geçer ve değerleme talebi bırakabilir.</p>
+        </div>
+        <div class="command-grid">
+          <article>
+            <span>AKTİF</span>
+            <h3>Yayındaki İlanlar</h3>
+            <strong>8</strong>
+            <p>Konut, ticari mülk ve yatırım odaklı güncel vitrin seçkisi.</p>
+          </article>
+          <article>
+            <span>EKİP</span>
+            <h3>Danışman Ağı</h3>
+            <strong>3</strong>
+            <p>Uzmanlık alanlarına göre şekillenen danışman ve broker görünümü.</p>
+          </article>
+          <article>
+            <span>İŞLEM</span>
+            <h3>Talep Akışı</h3>
+            <strong>7/24</strong>
+            <p>Telefon, WhatsApp ve hızlı formlar üzerinden sürekli erişilebilir yapı.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ilanlar">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span></span>Aktif İlanlar</div>
+            <h2>Müşterinin girdiği anda inceleyebileceği, <em>detayı güçlü ve kurumsal sunulan</em> ilanlar.</h2>
+          </div>
+          <div class="head-side">
+            <p>Her ilan kartı yalnızca kapak görselinden ibaret değildir. İlan detayında yaşam senaryosu, çevresel avantajlar, teknik bilgiler ve hızlı iletişim akışı birlikte sunulur.</p>
+            <button class="text-arrow" type="button" data-open="search">Filtreli aramayı aç <span>↗</span></button>
+          </div>
+        </div>
+
+        <div class="toolbar reveal">
+          <label><span>İşlem Türü</span><select id="quickType"><option value="all">Tümü</option><option value="satilik">Satılık</option><option value="kiralik">Kiralık</option></select></label>
+          <label><span>Bölge</span><select id="quickDistrict"><option value="all">Tümü</option><option value="atasehir">Ataşehir</option><option value="kadikoy">Kadıköy</option><option value="uskudar">Üsküdar</option><option value="maltepe">Maltepe</option><option value="bagcilar">Bağcılar</option><option value="sancaktepe">Sancaktepe</option></select></label>
+          <label><span>Kategori</span><select id="quickCategory"><option value="all">Tümü</option><option value="daire">Daire</option><option value="villa">Villa</option><option value="ticari">Ticari</option><option value="arsa">Arsa</option></select></label>
+          <button class="toolbar-submit" id="quickSearchBtn" type="button">Uygun İlanları Göster <span>↗</span></button>
+        </div>
+
+        <div class="listing-grid" id="listingGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="projeler">
+      <div class="shell">
+        <div class="section-head light-head reveal">
+          <div>
+            <div class="eyebrow light"><span></span>Projeler</div>
+            <h2>Geçmiş ve devam eden projelerle <em>şirketin hafızasını ve güvenini</em> görünür kılın.</h2>
+          </div>
+          <div class="head-side">
+            <p>Gayrimenkul şirketleri için geçmiş projeler, tamamlanan teslimler ve öne çıkan lansmanlar güven inşa eden en önemli kurumsal bloklardan biridir.</p>
+          </div>
+        </div>
+
+        <div class="project-toolbar reveal">
+          <button class="project-tab active" type="button" data-project-filter="all">Tümü</button>
+          <button class="project-tab" type="button" data-project-filter="devam">Devam Eden Projeler</button>
+          <button class="project-tab" type="button" data-project-filter="tamam">Tamamlanan Projeler</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="bolgeler">
+      <div class="shell region-layout">
+        <div class="region-copy reveal">
+          <div class="eyebrow"><span></span>Bölgeler</div>
+          <h2>Her semti aynı dille değil, <em>kendi talep dinamiğiyle</em> ele alıyoruz.</h2>
+          <p>Ataşehir ve Kadıköy’ün premium yaşam dili ile Bağcılar ve Sancaktepe’nin farklı yatırım davranışları aynı çatı altında fakat ayrı stratejilerle değerlendirilir. Bu da daha güçlü konumlandırma ve daha doğru sunum demektir.</p>
+          <div class="region-tabs">
+            <button class="region-tab active" type="button" data-region="atasehir">Ataşehir</button>
+            <button class="region-tab" type="button" data-region="kadikoy">Kadıköy</button>
+            <button class="region-tab" type="button" data-region="uskudar">Üsküdar</button>
+            <button class="region-tab" type="button" data-region="maltepe">Maltepe</button>
+            <button class="region-tab" type="button" data-region="bagcilar">Bağcılar</button>
+            <button class="region-tab" type="button" data-region="sancaktepe">Sancaktepe</button>
+          </div>
+        </div>
+
+        <div class="region-card reveal delay-1">
+          <img id="regionImage" src="https://images.pexels.com/photos/37347/office-sitting-room-executive-sitting.jpg?auto=compress&cs=tinysrgb&w=1400" alt="Ataşehir bölgesi" />
+          <div class="region-detail">
+            <span id="regionLabel">ATAŞEHİR</span>
+            <h3 id="regionTitle">Kurumsal yaşam, rezidans kültürü ve güçlü yatırım algısıyla öne çıkan merkez.</h3>
+            <p id="regionText">Ataşehir; finans ve yaşam aksının buluştuğu, rezidans, site ve ticari kullanımların dengeli biçimde talep gördüğü bir premium şehir bölgesidir.</p>
+            <div class="region-tags" id="regionTags"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="ekibimiz">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span></span>Ekibimiz</div>
+            <h2>Müşteri ilişkisini taşıyan <em>güçlü danışman ve broker ağı.</em></h2>
+          </div>
+          <div class="head-side">
+            <p>Ekip alanı sadece iletişim kartı gibi değil; yetkinlik, uzmanlık alanı ve aktif portföy algısı yaratacak biçimde tasarlandı.</p>
+          </div>
+        </div>
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-avatar">SU</div>
+            <div class="team-body">
+              <small>OFİS SAHİBİ (BROKER)</small>
+              <h3>Sevgi Uyguner</h3>
+              <p>Kurumsal müşteri yönetimi, konut portföy stratejisi ve yatırım odaklı yönlendirme süreçlerinde öne çıkan broker profili.</p>
+              <div class="team-meta"><span>Uzmanlık: Konut & Yatırım</span><span>Portföy: 3 aktif ilan</span></div>
+              <a class="team-phone" href="tel:+905056846107">0 (505) 684 61 07</a>
+            </div>
+          </article>
+
+          <article class="team-card reveal delay-1">
+            <div class="team-avatar">CU</div>
+            <div class="team-body">
+              <small>GAYRİMENKUL DANIŞMANI</small>
+              <h3>Cem Uyguner</h3>
+              <p>İstanbul Anadolu Yakası odaklı portföy sunumu, ticari görüşmeler ve talep-mülk eşleştirmelerinde aktif rol alan danışman.</p>
+              <div class="team-meta"><span>Uzmanlık: Konut & Ticari</span><span>Portföy: 5 aktif ilan</span></div>
+              <a class="team-phone" href="tel:+905333368502">0 (533) 336 85 02</a>
+            </div>
+          </article>
+
+          <article class="team-card reveal delay-2">
+            <div class="team-avatar">SU</div>
+            <div class="team-body">
+              <small>GAYRİMENKUL DANIŞMANI</small>
+              <h3>Sevgi Uyguner</h3>
+              <p>Portföy tanıtımı, müşteri karşılama ve ilan akışlarını yöneten destekleyici danışman rolü ile süreci tamamlayan ekip üyesi.</p>
+              <div class="team-meta"><span>Uzmanlık: Portföy Sunumu</span><span>Portföy: Danışmanlık desteği</span></div>
+              <button type="button" class="team-phone muted-phone">Takım İçi Ulaşım</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hizmetler">
+      <div class="shell services-layout">
+        <div class="services-copy reveal">
+          <div class="eyebrow"><span></span>Hizmetler</div>
+          <h2>Gayrimenkul şirketi için gereken temel modüller <em>tek kurumsal akışta.</em></h2>
+          <p>Satış danışmanlığından değerlemeye, proje pazarlamadan kiralama sürecine kadar kullanıcıya güven veren kurumsal bir yapı tasarlandı. Amaç yalnızca “güzel görünen” değil, gerçekten dönüşüm üreten bir site deneyimidir.</p>
+          <button class="btn btn-solid" type="button" data-open="valuation">Ücretsiz Değerleme Başlat</button>
+        </div>
+        <div class="services-grid reveal delay-1">
+          <article><span>01</span><h3>Satış Danışmanlığı</h3><p>Doğru fiyatlandırma ve nitelikli alıcı erişimi ile işlem sürecini hızlandıran satış kurgusu.</p></article>
+          <article><span>02</span><h3>Kiralama Yönetimi</h3><p>Mülk sahibi ve kiracı tarafında dengeli, güvenli ve hızlı kiralama süreci.</p></article>
+          <article><span>03</span><h3>Proje Pazarlama</h3><p>Lansman, devam eden ve tamamlanan projeler için kurumsal sunum ve talep toplama akışı.</p></article>
+          <article><span>04</span><h3>Yatırım Danışmanlığı</h3><p>Bölgesel analiz, kullanım senaryosu ve uzun vadeli değer potansiyeli odaklı yönlendirme.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="shell cta-inner reveal">
+        <div>
+          <div class="eyebrow light"><span></span>Satmak / Kiralamak İstiyorum</div>
+          <h2>Mülkünüzü yayına almadan önce <em>doğru stratejiyi birlikte kuralım.</em></h2>
+          <p>Fiyat, hedef kitle, sunum dili ve ilan yapısı doğru kurulmadan başlayan her süreç zaman kaybı üretir. Önce birlikte planlayalım.</p>
+        </div>
+        <button class="btn btn-light" type="button" data-open="valuation">Değerleme Talebi Oluştur</button>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="iletisim">
+      <div class="shell contact-grid">
+        <div class="contact-copy reveal">
+          <div class="eyebrow"><span></span>İletişim</div>
+          <h2>Bilgi, randevu ve ilan talepleri için <em>doğrudan bağlanın.</em></h2>
+          <p>Telefon, WhatsApp ve hızlı talep formu üzerinden Queen Emlak ekibiyle doğrudan iletişim kurabilirsiniz.</p>
+          <div class="contact-cards">
+            <a href="tel:+905056846107"><small>OFİS SAHİBİ (BROKER)</small><strong>0 (505) 684 61 07</strong></a>
+            <a href="tel:+905333368502"><small>GAYRİMENKUL DANIŞMANI</small><strong>0 (533) 336 85 02</strong></a>
+            <div><small>OFİS ADRESİ</small><strong>Barbaros, 34746 Ataşehir / İstanbul</strong></div>
+          </div>
+        </div>
+        <form class="contact-form reveal delay-1" id="contactForm">
+          <div class="form-head"><span>Hızlı Talep</span><p>Bilgilerinizi bırakın, hazırlanmış WhatsApp mesajı ile talebiniz hızlıca ulaşsın.</p></div>
+          <label><span>Ad Soyad</span><input name="name" required autocomplete="name" placeholder="Adınız Soyadınız"></label>
+          <label><span>Telefon</span><input name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></label>
+          <label><span>Konu</span><select name="topic"><option>Gayrimenkul Alımı</option><option>Gayrimenkul Satışı</option><option>Kiralama</option><option>Ücretsiz Değerleme</option><option>Proje Bilgisi</option><option>Yatırım Danışmanlığı</option></select></label>
+          <button class="btn btn-solid full" type="submit">Talebi WhatsApp ile Gönder</button>
+          <small class="form-note">Demo sürümde form hızlı ve sorunsuz kullanım için WhatsApp yönlendirmesiyle çalışır.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-main">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">QE</span><span class="brand-copy"><strong>QUEEN</strong><small>EMLAK</small></span></a>
+      <div class="footer-links"><a href="#ilanlar">İlanlar</a><a href="#projeler">Projeler</a><a href="#ekibimiz">Ekibimiz</a><a href="#hizmetler">Hizmetler</a><a href="#iletisim">İletişim</a></div>
+      <div class="footer-actions"><a href="tel:+905056846107">Ara</a><a href="https://wa.me/905056846107" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>© 2026 Queen Emlak</span><span>KVKK · Çerez Politikası · Yasal Uyarı</span></div>
+  </footer>
+
+  <div class="mobile-contact-bar" aria-label="Hızlı iletişim">
+    <a href="tel:+905056846107"><span>☎</span>Ara</a>
+    <button type="button" data-open="valuation"><span>◇</span>Değerleme</button>
+    <a href="https://wa.me/905056846107" target="_blank" rel="noopener"><span>↗</span>WhatsApp</a>
+  </div>
+
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel search-panel" role="dialog" aria-modal="true" aria-label="İlan arama">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div class="modal-heading"><span>İLAN ARAMA</span><h2>İstanbul genelindeki aktif ilanları filtreleyin ve detaylarına aynı akışta ulaşın.</h2></div>
+      <div class="modal-filters">
+        <label><span>İşlem</span><select id="filterType"><option value="all">Tümü</option><option value="satilik">Satılık</option><option value="kiralik">Kiralık</option></select></label>
+        <label><span>Bölge</span><select id="filterDistrict"><option value="all">Tümü</option><option value="atasehir">Ataşehir</option><option value="kadikoy">Kadıköy</option><option value="uskudar">Üsküdar</option><option value="maltepe">Maltepe</option><option value="bagcilar">Bağcılar</option><option value="sancaktepe">Sancaktepe</option></select></label>
+        <label><span>Kategori</span><select id="filterCategory"><option value="all">Tümü</option><option value="daire">Daire</option><option value="villa">Villa</option><option value="ticari">Ticari</option><option value="arsa">Arsa</option></select></label>
+        <label><span>Maks. Fiyat</span><select id="filterPrice"><option value="999999999">Farketmez</option><option value="5000000">5.000.000 TL</option><option value="9000000">9.000.000 TL</option><option value="15000000">15.000.000 TL</option><option value="25000000">25.000.000 TL</option></select></label>
+      </div>
+      <div class="modal-results">
+        <div class="results-head"><span id="resultCount">0 sonuç</span><button class="clear-filters" id="clearFilters" type="button">Filtreleri temizle</button></div>
+        <div id="modalListingGrid" class="modal-listing-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="listingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel listing-detail" role="dialog" aria-modal="true" aria-label="İlan detayı">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div id="listingDetail"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="valuationModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel valuation-panel" role="dialog" aria-modal="true" aria-label="Değerleme formu">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div class="modal-heading"><span>ÜCRETSİZ DEĞERLEME</span><h2>Mülkünüzü birkaç adımda tanıyalım.</h2><p>Bilgileriniz doğrudan Queen Emlak iletişim hattına yönlendirilir.</p></div>
+      <form id="valuationForm" class="valuation-form">
+        <div class="step-indicator"><span class="active"></span><span></span><span></span></div>
+        <div class="form-step active" data-step="1">
+          <label><span>Bölge</span><select name="district" required><option value="">Seçin</option><option>Ataşehir</option><option>Kadıköy</option><option>Üsküdar</option><option>Maltepe</option><option>Bağcılar</option><option>Sancaktepe</option></select></label>
+          <label><span>Gayrimenkul Tipi</span><select name="property" required><option>Daire</option><option>Villa</option><option>Ticari</option><option>Arsa</option><option>Diğer</option></select></label>
+          <label><span>İşlem Türü</span><select name="goal" required><option>Satış</option><option>Kiralama</option><option>Genel Değer Bilgisi</option></select></label>
+          <button class="btn btn-solid full next-step" type="button">Devam Et</button>
+        </div>
+        <div class="form-step" data-step="2">
+          <label><span>Brüt m²</span><input name="sqm" required inputmode="numeric" placeholder="Örn. 160"></label>
+          <label><span>Oda Sayısı</span><select name="rooms"><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1</option><option>5+1 ve üzeri</option><option>Uygulanmaz</option></select></label>
+          <label><span>Beklenen Fiyat</span><input name="expectation" inputmode="numeric" placeholder="Opsiyonel"></label>
+          <div class="step-actions"><button class="btn btn-outline prev-step" type="button">Geri</button><button class="btn btn-solid next-step" type="button">Devam Et</button></div>
+        </div>
+        <div class="form-step" data-step="3">
+          <label><span>Ad Soyad</span><input name="name" required autocomplete="name"></label>
+          <label><span>Telefon</span><input name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></label>
+          <label><span>Not</span><textarea name="note" rows="3" placeholder="Eklemek istediğiniz detayları yazabilirsiniz."></textarea></label>
+          <div class="step-actions"><button class="btn btn-outline prev-step" type="button">Geri</button><button class="btn btn-solid" type="submit">Talebi WhatsApp'tan Gönder</button></div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
